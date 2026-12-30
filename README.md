@@ -56,3 +56,28 @@ A RESTful API built using Node.js, Express.js and PostgreSQL to manage student r
 ## Author
 
 Mohammad Sameer
+
+## Search and Pagination
+
+Example: GET /students?page=1&limit=5&search=BCA
+
+- page: Page number
+- limit: Number of students per page
+- search: Search by name or course
+
+## Error Handling
+
+- 400: Bad Request
+- 404: Not Found
+- 409: Conflict
+- 500: Internal Server Error
+
+## Project Structure
+
+- server.js: Express server and API routes
+- db.js: PostgreSQL database connection
+- test-db.js: Database testing
+- .env: Environment configuration
+- .gitignore: Git ignored files
+- README.md: Project documentation
+
